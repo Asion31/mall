@@ -74,3 +74,6 @@ rabbitmq:
     name:
       cancelOrder: cancelOrderQueue
 
+#浏览记录过期保留配置
+read-history:
+  hold-day: 30

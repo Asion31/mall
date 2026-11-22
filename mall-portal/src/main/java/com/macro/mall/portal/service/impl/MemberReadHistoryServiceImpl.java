@@ -13,8 +13,10 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
+import org.springframework.util.CollectionUtils;
 
 import java.util.ArrayList;
+import java.util.Calendar;
 import java.util.Date;
 import java.util.List;
 
@@ -27,12 +29,18 @@ public class MemberReadHistoryServiceImpl implements MemberReadHistoryService {
 
     @Value("${mongo.insert.sqlEnable}")
     private Boolean sqlEnable;
+
+    //E6新增：浏览记录保留天数
+    @Value("${read-history.hold-day:30}")
+    private Integer holdDay;
+
     @Autowired
     private PmsProductMapper productMapper;
     @Autowired
     private MemberReadHistoryRepository memberReadHistoryRepository;
     @Autowired
     private UmsMemberService memberService;
+
     @Override
     public int create(MemberReadHistory memberReadHistory) {
         if (memberReadHistory.getProductId() == null) {
@@ -60,21 +68,32 @@ public class MemberReadHistoryServiceImpl implements MemberReadHistoryService {
 
     @Override
     public int delete(List<String> ids) {
-        List<MemberReadHistory> deleteList = new ArrayList<>();
-        for(String id:ids){
-            MemberReadHistory memberReadHistory = new MemberReadHistory();
-            memberReadHistory.setId(id);
-            deleteList.add(memberReadHistory);
+        //编码规范取舍：选用!CollectionUtils.isEmpty，不手写 ids!=null&&!ids.isEmpty()
+        if (!CollectionUtils.isEmpty(ids)) {
+            List<MemberReadHistory> deleteList = new ArrayList<>();
+            for(String id:ids){
+                MemberReadHistory memberReadHistory = new MemberReadHistory();
+                memberReadHistory.setId(id);
+                deleteList.add(memberReadHistory);
+            }
+            memberReadHistoryRepository.deleteAll(deleteList);
+            return ids.size();
         }
-        memberReadHistoryRepository.deleteAll(deleteList);
-        return ids.size();
+        return 0;
     }
+
 
     @Override
     public Page<MemberReadHistory> list(Integer pageNum, Integer pageSize) {
         UmsMember member = memberService.getCurrentMember();
         Pageable pageable = PageRequest.of(pageNum-1, pageSize);
-        return memberReadHistoryRepository.findByMemberIdOrderByCreateTimeDesc(member.getId(),pageable);
+        //E6：计算过期截止时间
+        Calendar calendar = Calendar.getInstance();
+        calendar.add(Calendar.DAY_OF_MONTH, -holdDay);
+        Date expireLine = calendar.getTime();
+        //调用E6新增的带时间过滤的Repository方法
+        return memberReadHistoryRepository.findByMemberIdAndCreateTimeGreaterThanEqualOrderByCreateTimeDesc(
+                member.getId(), expireLine, pageable);
     }
 
     @Override

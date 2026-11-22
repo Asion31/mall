@@ -37,6 +37,7 @@ public class SDCE504Test {
      */
     @Test
     void testListMethodContract() {
+
         assertNotNull(readHistoryService);
         readHistoryService.list(1,10);
         verify(readHistoryService).list(1,10);
