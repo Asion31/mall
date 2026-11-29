@@ -1,0 +1,7 @@
+示例：E4-03  模块：mall-portal  基线：exp/E4  测试：SDCE403StockWarningTest
+改前 exp/E4：fail（预期 fail）  [INFO] Tests run: 4, Failures: 3, Errors: 0, Skipped: 0
+[ERROR]   SDCE403StockWarningTest.orderWarnsAfterLockingAndKeepsResult:144 expected: <1> but was: <0>
+[ERROR]   SDCE403StockWarningTest.paymentWarnsOnlyBelowThresholdAndKeepsReturnValue:56 expected: <1> but was: <0>
+[ERROR]   SDCE403StockWarningTest.warningReadFailureDoesNotChangeSuccessfulPaymentResult:95 expected: <1> but was: <0>
+改后 7dacd1fd：pass（预期 pass）  [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
