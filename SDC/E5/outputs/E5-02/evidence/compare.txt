@@ -1,0 +1,9 @@
+示例：E5-02  模块：mall-admin  基线：exp/E5  测试：SDCE502Test
+外部库用例（本地未连 13306/27018，已留待 CI REQUIRE_DB=1 强制运行）：SDCE502DatabaseTest
+改前 exp/E5：fail（预期 fail）  [INFO] Tests run: 8, Failures: 4, Errors: 0, Skipped: 0
+[ERROR]   SDCE502Test.allMissingIdsReturnZeroWithoutDeleteOrCategoryUpdate:183 Unexpected exception thrown: java.lang.NullPointerException: Cannot invoke "com.macro.mall.model.PmsProductAttribute.getType()" because "pmsProductAttribute" is null
+[ERROR]   SDCE502Test.duplicateIdCountedOnceAndMissingIdDoesNotDecrement:131 expected: <[1, 1]> but was: <[0, 2]>
+[ERROR]   SDCE502Test.mixedCategoriesEachLoseOneSpecification:97 expected: <[1, 1]> but was: <[0, 2]>
+[ERROR]   SDCE502Test.sameCategorySpecAndParamDecrementSeparateCounters:114 expected: <1> but was: <0>
+改后 79921a43：pass（预期 pass）  [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
