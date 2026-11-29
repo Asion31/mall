@@ -1,0 +1,7 @@
+示例：E3-05  模块：mall-admin  基线：exp/E3  测试：SDCE305Test
+改前 exp/E3：fail（预期 fail）  [INFO] Tests run: 6, Failures: 3, Errors: 0, Skipped: 0
+[ERROR]   SDCE305Test.duplicateProductIdsKeepTheFirstRecord:48 expected: <2> but was: <3>
+[ERROR]   SDCE305Test.nonAdjacentDuplicateKeepsTheFirstRecord:91 expected: <2> but was: <3>
+[ERROR]   SDCE305Test.returnedCountSumsMapperResults:104 expected: <1> but was: <2>
+改后 f2491f24：pass（预期 pass）  [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
