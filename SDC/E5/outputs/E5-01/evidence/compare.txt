@@ -1,0 +1,5 @@
+示例：E5-01  模块：mall-portal  基线：exp/E5  测试：SDCE501Test
+改前 exp/E5：fail（预期 fail）  [INFO] Tests run: 2, Failures: 1, Errors: 0, Skipped: 0
+[ERROR]   SDCE501Test.mergeUpdatesSavedQuantityAndModifyDate:61 saved modifyDate=1000 ==> expected: <true> but was: <false>
+改后 5b54df60：pass（预期 pass）  [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
