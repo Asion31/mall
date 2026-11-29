@@ -1,0 +1,25 @@
+示例：E3-03  模块：mall-portal  基线：exp/E3  测试：SDCE303Test
+外部库用例（本地未连 13306/27018，已留待 CI REQUIRE_DB=1 强制运行）：SDCE303MongoTest
+改前 exp/E3：absent（预期 absent）  [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[45,24] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[51,36] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[53,27] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[60,24] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[65,45] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[66,44] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[75,49] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[76,49] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[79,55] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[80,36] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[86,47] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[95,36] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[45,24] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[51,36] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[53,27] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[60,24] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[65,45] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[66,44] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[75,49] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.QfWffI9EaR/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE303Test.java:[76,49] 找不到符号
+改后 aa678b6a：pass（预期 pass）  [INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
