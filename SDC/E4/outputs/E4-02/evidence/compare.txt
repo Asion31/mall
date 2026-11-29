@@ -1,0 +1,15 @@
+示例：E4-02  模块：mall-admin  基线：exp/E4  测试：SDCE402Test
+外部库用例（本地未连 13306/27018，已留待 CI REQUIRE_DB=1 强制运行）：SDCE402DatabaseTest
+改前 exp/E4：absent（预期 absent）  [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EoIBiqHtI3/base/mall-admin/src/test/java/com/macro/mall/sdc/e4/SDCE402Test.java:[38,24] 无法将类 com.macro.mall.service.impl.PmsBrandServiceImpl中的方法 listBrand应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EoIBiqHtI3/base/mall-admin/src/test/java/com/macro/mall/sdc/e4/SDCE402Test.java:[53,24] 无法将类 com.macro.mall.service.impl.PmsBrandServiceImpl中的方法 listBrand应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EoIBiqHtI3/base/mall-admin/src/test/java/com/macro/mall/sdc/e4/SDCE402Test.java:[76,24] 无法将类 com.macro.mall.service.impl.PmsBrandServiceImpl中的方法 listBrand应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EoIBiqHtI3/base/mall-admin/src/test/java/com/macro/mall/sdc/e4/SDCE402Test.java:[87,84] 无法将类 com.macro.mall.service.impl.PmsBrandServiceImpl中的方法 listBrand应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EoIBiqHtI3/base/mall-admin/src/test/java/com/macro/mall/sdc/e4/SDCE402Test.java:[100,19] 对于getList(java.lang.String,int,int,int,int), 找不到合适的方法
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EoIBiqHtI3/base/mall-admin/src/test/java/com/macro/mall/sdc/e4/SDCE402Test.java:[38,24] 无法将类 com.macro.mall.service.impl.PmsBrandServiceImpl中的方法 listBrand应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EoIBiqHtI3/base/mall-admin/src/test/java/com/macro/mall/sdc/e4/SDCE402Test.java:[53,24] 无法将类 com.macro.mall.service.impl.PmsBrandServiceImpl中的方法 listBrand应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EoIBiqHtI3/base/mall-admin/src/test/java/com/macro/mall/sdc/e4/SDCE402Test.java:[76,24] 无法将类 com.macro.mall.service.impl.PmsBrandServiceImpl中的方法 listBrand应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EoIBiqHtI3/base/mall-admin/src/test/java/com/macro/mall/sdc/e4/SDCE402Test.java:[87,84] 无法将类 com.macro.mall.service.impl.PmsBrandServiceImpl中的方法 listBrand应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EoIBiqHtI3/base/mall-admin/src/test/java/com/macro/mall/sdc/e4/SDCE402Test.java:[100,19] 对于getList(java.lang.String,int,int,int,int), 找不到合适的方法
+改后 b6363886：pass（预期 pass）  [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
