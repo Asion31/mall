@@ -1,0 +1,4 @@
+示例：E2-05  模块：mall-admin  基线：exp/E2  测试：SDCE205AdminCacheTest
+改前 exp/E2：pass（预期 pass）  [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+改后 8a2be318：pass（预期 pass）  [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
