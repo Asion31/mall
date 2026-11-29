@@ -1,0 +1,14 @@
+示例：E5-03  模块：mall-admin  基线：exp/E5  测试：SDCE503Test
+外部库用例（本地未连 13306/27018，已留待 CI REQUIRE_DB=1 强制运行）：SDCE503TransactionTest
+改前 exp/E5：fail（预期 fail）  [INFO] Tests run: 13, Failures: 9, Errors: 0, Skipped: 0
+[ERROR]   SDCE503Test.missingTargetCategoryRejectsBeforeWrite:169 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE503Test.movingParameterFromZeroParamCountStaysZero:250->persisted:287 category 101 count was not persisted ==> expected: not <null>
+[ERROR]   SDCE503Test.movingSpecificationFromZeroAttributeCountStaysZero:239->persisted:287 category 101 count was not persisted ==> expected: not <null>
+[ERROR]   SDCE503Test.onlyCategoryChangeKeepsTypeCounter:142 expected: <0> but was: <1>
+[ERROR]   SDCE503Test.onlyCategoryChangeMovesParameterCount:158 expected: <0> but was: <1>
+[ERROR]   SDCE503Test.onlyTypeChangeFromParameterMaintainsBothCounters:128 expected: <1> but was: <0>
+[ERROR]   SDCE503Test.onlyTypeChangeMaintainsBothCounters:114 expected: <0> but was: <1>
+[ERROR]   SDCE503Test.specificationMovesToAnotherCategoryParameter:77 expected: <0> but was: <1>
+[ERROR]   SDCE503Test.updateTransactionAttributeIsPresent:307 expected: not <null>
+改后 d1f7bcec：pass（预期 pass）  [INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
