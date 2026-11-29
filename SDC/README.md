@@ -1,41 +1,17 @@
-# SDC — software design and conventions
+# SDC —《软件设计与规范（2026秋·路线 A）》课程仓库入口
 
-SDC 指 software design and conventions。学生以对应课件和个人选题 Issue 为入口，按题目说明准备环境、记录版本并完成实验。
+本仓库基于上游 `macrozheng/mall`（固定基线 `baseline-dcaa93b3` / `dcaa93b3`），按正向工程七周主线（**W1 架构 → W2 模块/DI → W3 算法与双规范 → W4 存储/事务/缓存 → W5 界面契约 → W6 部署配置 → W7 验收与 AI 边界**）提供每讲一套独立脚手架与示例分支：
 
-当前结构：
-
-- 基线标签 `baseline-dcaa93b3`（与分支 `sdc-teaching` 指向同一提交 `dcaa93b3`）：上游原版。E1 直接在基线上做，没有脚手架分支 `exp/E1`。
-- 实验脚手架 `exp/E2` … `exp/E7`：`SDC/E<n>/说明.md`、`SDC/compare.sh`、`SDC/environment/`、`.github/workflows/sdc-compare.yml`，不含示例答案。`exp/E2` 另有公共视图图件 `SDC/E2/diagrams/`；`exp/E7` 另有共用的 LLM 访问层（`mall-portal/src/main/java/com/macro/mall/portal/llm/` 与 `langchain4j-open-ai` 依赖）和评测支持类。
-- 示例分支 `exp/e<n>-<NN>`：从对应脚手架分出。`NN=00` 是教师演示。E2-00 是 Issue #42，E2-01 是 Issue #43；E4-00 是 Issue #20；E5-00 是 Issue #44；E6-00 是 Issue #14。E6-07（Issue #26）是扩展，不是教师演示。
-- Issue #2–#44，按标签查看，例如 [E3](https://github.com/meng004/mall/issues?q=label%3AE3)。
-- 对照脚本 `SDC/compare.sh`。推送示例分支时，工作流 `.github/workflows/sdc-compare.yml` 自动重跑对照。
-- 分支 `sdc-java-migration` 存放课程文档和教师参考材料，含教师参考实现，不是做作业的起点。
-
-教师/助教看[环境准备](教师环境准备.md)。前端与微服务对照只用于已有理论讲解，不增加部署作业。课程边界：[理论章节](课程理论章节.md)、[实验方案](课程实验方案.md)、[考核方案](课程考核方案.md)。课程成绩构成不变，作业使用分实验评分细则；既有测试及安全要求保留。
-
-## 实验导航
-
-| 实验 | 课堂内容 | 入口 |
-|---|---|---|
-| E1 | 系统理解、依赖图、源码与运行证据 | 基线 `baseline-dcaa93b3`（见对应课件和 Issue）。本页 [E1 说明](E1/说明.md) 是迁移前旧结构 |
-| E2 | 分层问题、两种解耦方案与架构视图 | [exp/E2 说明](https://github.com/meng004/mall/blob/exp/E2/SDC/E2/说明.md) · [Issue 标签 E2](https://github.com/meng004/mall/issues?q=label%3AE2) |
-| E3 | 规格、登录失败契约（服务层给出失败语义）、HTTP 边界测试 | [exp/E3 说明](https://github.com/meng004/mall/blob/exp/E3/SDC/E3/说明.md) · [Issue 标签 E3](https://github.com/meng004/mall/issues?q=label%3AE3) |
-| E4 | 策略重构、金额与行为特征测试 | [exp/E4 说明](https://github.com/meng004/mall/blob/exp/E4/SDC/E4/说明.md) · [Issue 标签 E4](https://github.com/meng004/mall/issues?q=label%3AE4) |
-| E5 | 库存需求变更的影响分析 | [exp/E5 说明](https://github.com/meng004/mall/blob/exp/E5/SDC/E5/说明.md) · [Issue 标签 E5](https://github.com/meng004/mall/issues?q=label%3AE5) |
-| E6 | 会员价（E6-00，#14）；库存预警为扩展（E6-07，#26） | [exp/E6 说明](https://github.com/meng004/mall/blob/exp/E6/SDC/E6/说明.md) · [Issue 标签 E6](https://github.com/meng004/mall/issues?q=label%3AE6) |
-| E7 | 双查询实现、LLM 访问封装、只读验收 | [exp/E7 说明](https://github.com/meng004/mall/blob/exp/E7/SDC/E7/说明.md) · [Issue 标签 E7](https://github.com/meng004/mall/issues?q=label%3AE7) |
-
-## 迁移前的旧结构（历史）
-
-实验代码曾放在 `SDC/E1`–`E7` 模块，首次检查用 `mvn -pl SDC/E1 -am test`，教师对照用 `JavaEvidence`。产品改动也曾直接写在 `sdc-java-migration` 上。这些页面、日志和工具保留作历史记录，不再是学生入口。历史日志见 [evidence/java-migration](evidence/java-migration) 与[迁移验收](迁移验收.md)。
-
-## 设计与记录
-
-- [教师候选靶点库](教师候选靶点库.md)：教师演示 -00 之外的现行候选为 E1 6 项、E2 1 项（E2-01）、E3 6 项、E4 5 项、E5 6 项、E6 6 项、E7 6 项；E6-07 是 E5-00 的实现扩展，不作个人成果。E7 完整业务设计与筛选理由也统一在本库，含代码依据、考核能力、验收边界与验证状态；学生每次只选一个。
-- 历史核对与产出记录见 SDC 目录下的历史文件，编号已过时。现行选题以教师候选靶点库与 GitHub Issue 为准。
-- [迁移设计](SDC迁移设计.md)
-- [实施计划](实施计划.md)
-- [迁移验收](迁移验收.md)
-- [历史评审](评审记录.md)
-
-课堂个人讲解、互评、录屏及模型服务凭据由师生准备；历史记录不代替这些活动。
+- **唯一业务代码基线**：`baseline-dcaa93b3`（`sdc-teaching` 指向同一提交）。
+- **七周实验脚手架**：`exp/E1` ～ `exp/E7`（均从 `baseline-dcaa93b3` 分出；其中 `exp/E1..E6` 零业务改码，`exp/E7` 提供共用 `portal/llm/*` 访问层与 `EvaluationSupport*` 评测支持类）。
+- **示例与选题映射**（`00` 为课堂教师示例，`01..0N` 为课后个人候选练习）：
+  - **W1 · E1（架构设计）**：[`exp/E1`](https://github.com/meng004/mall/tree/exp/E1) · [Issue 标签 `E1`](https://github.com/meng004/mall/issues?q=is%3Aissue+is%3Aopen+label%3AE1)（课堂 `E1-00`，候选 `E1-01..06`）
+  - **W2 · E2（模块与 DI）**：[`exp/E2`](https://github.com/meng004/mall/tree/exp/E2) · [Issue 标签 `E2`](https://github.com/meng004/mall/issues?q=is%3Aissue+is%3Aopen+label%3AE2)（课堂 `E2-00`、`E2-00-DI`，候选 `E2-01..05`）
+  - **W3 · E3（算法与双规范）**：[`exp/E3`](https://github.com/meng004/mall/tree/exp/E3) · [Issue 标签 `E3`](https://github.com/meng004/mall/issues?q=is%3Aissue+is%3Aopen+label%3AE3)（课堂 `E3-00`，候选 `E3-01..05`）
+  - **W4 · E4（存储、事务与缓存）**：[`exp/E4`](https://github.com/meng004/mall/tree/exp/E4) · [Issue 标签 `E4`](https://github.com/meng004/mall/issues?q=is%3Aissue+is%3Aopen+label%3AE4)（课堂 `E4-00`，候选 `E4-01..05`）
+  - **W5 · E5（界面 MVVM 与契约）**：[`exp/E5`](https://github.com/meng004/mall/tree/exp/E5) · [Issue 标签 `E5`](https://github.com/meng004/mall/issues?q=is%3Aissue+is%3Aopen+label%3AE5)（课堂 `E5-00`，候选 `E5-01..05`）
+  - **W6 · E6（部署与隔离配置）**：[`exp/E6`](https://github.com/meng004/mall/tree/exp/E6) · [Issue 标签 `E6`](https://github.com/meng004/mall/issues?q=is%3Aissue+is%3Aopen+label%3AE6)（课堂 `E6-00`，候选 `E6-01..03`；打包请使用 `-Ddocker.skip=true`）
+  - **W7 · E7（系统验收与 AI 边界）**：[`exp/E7`](https://github.com/meng004/mall/tree/exp/E7) · [Issue 标签 `E7`](https://github.com/meng004/mall/issues?q=is%3Aissue+is%3Aopen+label%3AE7)（课堂 `E7-00`，候选 `E7-01..06`）
+- **自动化对照门禁**：`SDC/compare.sh <ID>`（本地无外部库时验证离线断言且不漏报 `Skipped=0`/`Errors=0`；推送至 `exp/e*-*` 时由 `.github/workflows/sdc-compare.yml` 自动拉起 MySQL `13306` 与 Mongo `27018` 执行全量验证）。
+- **领域词汇表**：见 [SDC/CONTEXT.md](CONTEXT.md)。
+- **历史归档**：2026-11 重构前的全部旧分支快照已封存于 `archive/brownfield-20261129/*` 标签，对应历史 Issue 已标 `archive` 关闭。
