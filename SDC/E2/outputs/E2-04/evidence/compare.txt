@@ -1,0 +1,4 @@
+示例：E2-04  模块：mall-admin  基线：exp/E2  测试：SDCE204PrefrenceAreaTest  仅改后：SDCE204PrefrenceAreaWiringTest
+改前 exp/E2：pass（预期 pass）  [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+改后 d3518dc0：pass（预期 pass）  [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
