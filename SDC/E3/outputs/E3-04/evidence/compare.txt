@@ -1,0 +1,25 @@
+示例：E3-04  模块：mall-portal  基线：exp/E3  测试：SDCE304Test
+外部库用例（本地未连 13306/27018，已留待 CI REQUIRE_DB=1 强制运行）：SDCE304MongoTest
+改前 exp/E3：absent（预期 absent）  [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[56,53] 无法将类 com.macro.mall.portal.service.impl.MemberCollectionServiceImpl中的方法 list应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[62,36] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[68,24] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[71,53] 无法将类 com.macro.mall.portal.service.impl.MemberCollectionServiceImpl中的方法 list应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[75,27] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[81,24] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[90,53] 无法将类 com.macro.mall.portal.service.impl.MemberCollectionServiceImpl中的方法 list应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[98,24] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[101,53] 无法将类 com.macro.mall.portal.service.impl.MemberCollectionServiceImpl中的方法 list应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[105,36] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[110,24] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[115,78] 无法将类 com.macro.mall.portal.controller.MemberProductCollectionController中的方法 list应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[123,24] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[126,53] 无法将类 com.macro.mall.portal.service.impl.MemberCollectionServiceImpl中的方法 list应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[56,53] 无法将类 com.macro.mall.portal.service.impl.MemberCollectionServiceImpl中的方法 list应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[62,36] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[68,24] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[71,53] 无法将类 com.macro.mall.portal.service.impl.MemberCollectionServiceImpl中的方法 list应用到给定类型;
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[75,27] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.DndOb3veTM/base/mall-portal/src/test/java/com/macro/mall/sdc/e3/SDCE304Test.java:[81,24] 找不到符号
+改后 262f6128：pass（预期 pass）  [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
