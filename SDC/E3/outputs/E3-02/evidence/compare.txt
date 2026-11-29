@@ -1,0 +1,17 @@
+示例：E3-02  模块：mall-portal  基线：exp/E3  测试：SDCE302Test
+改前 exp/E3：fail（预期 fail）  [INFO] Tests run: 15, Failures: 13, Errors: 0, Skipped: 0
+[ERROR]   SDCE302Test.addNormalizesBlankToEmpty:56 expected: <> but was: <   >
+[ERROR]   SDCE302Test.addStripsIdeographicSpace:68 expected: <001234> but was: <　001234　>
+[ERROR]   SDCE302Test.addStripsSixDigitsAndKeepsLeadingZero:62 expected: <001234> but was: < 001234 >
+[ERROR]   SDCE302Test.invalidAddDoesNotInsert:75 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE302Test.invalidAddDoesNotInsert:75 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE302Test.invalidAddDoesNotInsert:75 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE302Test.invalidAddDoesNotInsert:75 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE302Test.invalidUpdateDoesNotWrite:133 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE302Test.invalidUpdateDoesNotWrite:133 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE302Test.invalidUpdateDoesNotWrite:133 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE302Test.invalidUpdateDoesNotWrite:133 Expected com.macro.mall.common.exception.ApiException to be thrown, but nothing was thrown.
+[ERROR]   SDCE302Test.updateBlankClearsStoredPostCode:125 expected: <> but was: < 	 >
+[ERROR]   SDCE302Test.updateStripsPaddedPostCodeWithinMemberScope:110 expected: <001234> but was: < 001234 >
+改后 44442d44：pass（预期 pass）  [INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
