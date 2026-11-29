@@ -1,0 +1,4 @@
+示例：E4-00  模块：mall-admin  基线：exp/E4  测试：SDCE400MappingTest,SDCE400TransactionProxyTest
+改前 exp/E4：pass（预期 pass）  [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+改后 54d5fab3：pass（预期 pass）  [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
