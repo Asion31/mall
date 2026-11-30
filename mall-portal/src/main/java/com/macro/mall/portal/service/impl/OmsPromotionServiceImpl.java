@@ -22,8 +22,12 @@ import java.util.*;
  */
 @Service
 public class OmsPromotionServiceImpl implements OmsPromotionService {
+    private final PortalProductDao portalProductDao;
+
     @Autowired
-    private PortalProductDao portalProductDao;
+    public OmsPromotionServiceImpl(PortalProductDao portalProductDao) {
+        this.portalProductDao = portalProductDao;
+    }
 
     @Override
     public List<CartPromotionItem> calcCartPromotion(List<OmsCartItem> cartItemList) {
